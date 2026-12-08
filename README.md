@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Venkata Govind Neelapu. Full-stack engineer and founder building AI agents and the products around them. Atlanta, GA.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/hero-dark.svg">
+    <img src="assets/v2/hero-light.svg" width="100%" alt="Venkata Govind Neelapu. Full-stack engineer and founder building AI agents and the products around them. Atlanta, GA.">
   </picture>
 </div>
 
@@ -32,7 +32,7 @@ Most of my time goes into **[Tailorly](https://tailorlycv.com)**, a chat-first c
 ### Selected work
 
 <!-- Cards sit on one line on purpose: whitespace inside the links renders as stray underlines. -->
-<p align="center"><a href="https://tailorlycv.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tailorly-dark.svg"><img src="assets/card-tailorly-light.svg" width="49.5%" alt="Tailorly, an AI career workspace. Live at tailorlycv.com. Built with Next.js, Supabase, OpenAI, and Stripe."></picture></a><a href="https://github.com/venkatagovindneelapu/runtime42"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-runtime42-dark.svg"><img src="assets/card-runtime42-light.svg" width="49.5%" alt="Runtime42, an AI app generator, in development. Built with React, Express, Postgres, and OpenAI. View source."></picture></a><a href="https://agenlytics.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agenlytics-dark.svg"><img src="assets/card-agenlytics-light.svg" width="49.5%" alt="Agenlytics, an AI data analyst. Open the live demo. Built with Next.js 15, Supabase, and the Vercel AI SDK."></picture></a><a href="https://pypi.org/project/dataanalysts/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dataanalysts-dark.svg"><img src="assets/card-dataanalysts-light.svg" width="49.5%" alt="dataanalysts, a Python package on PyPI, version 2.1.0. Built with Python, pandas, scikit-learn, and Matplotlib."></picture></a></p>
+<p align="center"><a href="https://tailorlycv.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-tailorly-dark.svg"><img src="assets/v2/card-tailorly-light.svg" width="49.5%" alt="Tailorly, an AI career workspace. Live at tailorlycv.com. Built with Next.js, Supabase, OpenAI, and Stripe."></picture></a><a href="https://github.com/venkatagovindneelapu/runtime42"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-runtime42-dark.svg"><img src="assets/v2/card-runtime42-light.svg" width="49.5%" alt="Runtime42, an AI app generator, in development. Built with React, Express, Postgres, and OpenAI. View source."></picture></a><a href="https://agenlytics.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-agenlytics-dark.svg"><img src="assets/v2/card-agenlytics-light.svg" width="49.5%" alt="Agenlytics, an AI data analyst. Open the live demo. Built with Next.js 15, Supabase, and the Vercel AI SDK."></picture></a><a href="https://pypi.org/project/dataanalysts/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/card-dataanalysts-dark.svg"><img src="assets/v2/card-dataanalysts-light.svg" width="49.5%" alt="dataanalysts, a Python package on PyPI, version 2.1.0. Built with Python, pandas, scikit-learn, and Matplotlib."></picture></a></p>
 
 <br>
 
