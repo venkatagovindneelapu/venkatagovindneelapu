@@ -1,39 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 236" width="520" height="236" role="img" aria-labelledby="title desc">
-  <title id="title">dataanalysts: Python package</title>
-  <desc id="desc">One-line functions for data cleaning, transformation, and visualization. Cuts the boilerplate out of everyday analysis work. Stack: Python · pandas · scikit-learn.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 312" width="492" height="312" role="img" aria-labelledby="title desc">
+  <title id="title">dataanalysts: Python package on PyPI</title>
+  <desc id="desc">One-line functions for data cleaning, transformation, and visualization. Less boilerplate, faster analysis. Built with Python, pandas, scikit-learn, Matplotlib.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0e121a"/><stop offset="1" stop-color="#0b0e14"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#3ddc97" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#3ddc97" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="clip"><rect width="520" height="236" rx="16"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f131b"/><stop offset="1" stop-color="#0b0e14"/></linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.2"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0.03"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity=".6"/><stop offset=".4" stop-color="#252c3a"/><stop offset="1" stop-color="#252c3a"/></linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="0.9" fill="#fbbf24" fill-opacity=".22"/></pattern>
+    <linearGradient id="fadeg" x1="0" y1="0" x2="1" y2="0"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="fade"><rect width="480" height="116" fill="url(#fadeg)"/></mask>
+    <clipPath id="clip"><rect width="480" height="300" rx="18"/></clipPath>
   </defs>
   <style>
     .sans { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif }
     .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace }
+    @keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
+    @keyframes ring { 0% { opacity: .5; transform: scale(1) } 100% { opacity: 0; transform: scale(2.6) } }
+    @keyframes reveal { from { opacity: 0 } to { opacity: 1 } }
+    .cursor { animation: blink 1.1s steps(1) infinite }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 2.2s ease-out infinite }
+    .l { animation: reveal .01s linear backwards }
+    @media (prefers-reduced-motion: reduce) { .cursor, .ring, .l { animation: none } .ring { opacity: 0 } }
   </style>
-  <g clip-path="url(#clip)">
-    <rect width="520" height="236" fill="url(#bg)"/>
-    <ellipse cx="480" cy="0" rx="260" ry="150" fill="url(#glow)"/>
+  <g transform="translate(6 6)">
+    <g clip-path="url(#clip)">
+      <rect width="480" height="300" fill="url(#bg)"/>
+      <rect width="480" height="116" fill="url(#cover)"/>
+      <rect width="480" height="116" fill="url(#dots)" mask="url(#fade)"/>
+      <path d="M0 116.500h480" stroke="#1c222d"/>
+      
+    <rect x="28" y="16" width="318" height="84" rx="10" fill="#11151e" stroke="#252c3a"/>
+    <circle cx="44" cy="31" r="3" fill="#2a3242"/><circle cx="55" cy="31" r="3" fill="#2a3242"/><circle cx="66" cy="31" r="3" fill="#2a3242"/>
+    <text x="44" y="62" class="mono" font-size="13"><tspan fill="#fbbf24">$</tspan><tspan dx="8" fill="#eef2f6">pip install dataanalysts</tspan></text>
+    <text x="44" y="84" class="mono" font-size="13"><tspan fill="#677080">&gt;&gt;&gt;</tspan><tspan dx="8" fill="#fbbf24">import</tspan><tspan dx="8" fill="#b4bdc8">dataanalysts</tspan><tspan dx="8" fill="#fbbf24">as</tspan><tspan dx="8" fill="#b4bdc8">da</tspan></text>
+    </g>
+    <rect x=".5" y=".5" width="479" height="299" rx="17.5" fill="none" stroke="url(#rim)"/>
+    <rect x="395" y="14" width="69" height="24" rx="12" fill="#11151e" fill-opacity=".85" stroke="#252c3a"/><text x="407" y="30" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#b4bdc8">V2.1.0</text>
+
+    <text x="24" y="155" class="sans" font-size="23" font-weight="700" letter-spacing="-.4" fill="#eef2f6">dataanalysts</text>
+    <text x="24" y="176" class="sans" font-size="13.500" fill="#8b949e">Python package on PyPI</text>
+    <text x="438" y="154" text-anchor="end" class="mono" font-size="12.500" font-weight="700" fill="#fbbf24">View on PyPI</text>
+    <path d="M445 155l9.500-9.500m-7.500 0h7.500v7.500" fill="none" stroke="#fbbf24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text class="sans" font-size="15" fill="#b4bdc8"><tspan x="24" y="206">One-line functions for data cleaning, transformation,</tspan><tspan x="24" y="229">and visualization. Less boilerplate, faster analysis.</tspan></text>
+    <rect x="24" y="250" width="62" height="26" rx="13" fill="#171c27" stroke="#252c3a"/><text x="55.0" y="267.300" text-anchor="middle" class="mono" font-size="11.500" fill="#b4bdc8">Python</text><rect x="94" y="250" width="62" height="26" rx="13" fill="#171c27" stroke="#252c3a"/><text x="125.0" y="267.300" text-anchor="middle" class="mono" font-size="11.500" fill="#b4bdc8">pandas</text><rect x="164" y="250" width="104" height="26" rx="13" fill="#171c27" stroke="#252c3a"/><text x="216.0" y="267.300" text-anchor="middle" class="mono" font-size="11.500" fill="#b4bdc8">scikit-learn</text><rect x="276" y="250" width="90" height="26" rx="13" fill="#171c27" stroke="#252c3a"/><text x="321.0" y="267.300" text-anchor="middle" class="mono" font-size="11.500" fill="#b4bdc8">Matplotlib</text>
   </g>
-  <rect x="0.5" y="0.5" width="519" height="235" rx="15.5" fill="none" stroke="#232a38"/>
-
-  <rect x="28" y="26" width="44" height="44" rx="12" fill="#151a24" stroke="#232a38"/>
-  <text x="50" y="55.5" text-anchor="middle" class="mono" font-size="20" font-weight="700" fill="#3ddc97">D</text>
-  <text x="88" y="46" class="sans" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#e6edf3">dataanalysts</text>
-  <text x="88" y="66" class="sans" font-size="13.5" fill="#8b949e">Python package</text>
-
-  <rect x="347" y="30" width="145" height="24" rx="12" fill="#151a24" stroke="#232a38"/>
-  
-  <text x="358" y="46" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#aab4c0">ON PYPI · V2.1.0</text>
-
-  <text class="sans" font-size="15" fill="#aab4c0"><tspan x="28" y="112">One-line functions for data cleaning, transformation,</tspan><tspan x="28" y="135">and visualization. Cuts the boilerplate out of everyday</tspan><tspan x="28" y="158">analysis work.</tspan></text>
-
-  <path d="M28 186h464" stroke="#1b212c"/>
-  <text x="28" y="212" class="mono" font-size="12" fill="#6b7482">Python · pandas · scikit-learn</text>
-  <text x="474" y="212" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#3ddc97">pip install</text>
-  <path d="M481 213l9-9m-7 0h7v7" fill="none" stroke="#3ddc97" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -1,39 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 236" width="520" height="236" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 312" width="492" height="312" role="img" aria-labelledby="title desc">
   <title id="title">Tailorly: AI career workspace</title>
-  <desc id="desc">Chat-first career platform. Tailors resumes, scores them against job descriptions, matches roles, and auto-applies. “Cursor for careers.” Stack: Next.js · Supabase · OpenAI · Stripe.</desc>
+  <desc id="desc">Tailors resumes, scores them against job descriptions, matches roles, and auto-applies, all from one chat. Built with Next.js, Supabase, OpenAI, Stripe.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f7f9fb"/><stop offset="1" stop-color="#ffffff"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#18b377" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#18b377" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="clip"><rect width="520" height="236" rx="16"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f9fb"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b8a58" stop-opacity="0.16"/><stop offset="1" stop-color="#0b8a58" stop-opacity="0.03"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b8a58" stop-opacity=".6"/><stop offset=".4" stop-color="#d5dbe2"/><stop offset="1" stop-color="#d5dbe2"/></linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="0.9" fill="#0b8a58" fill-opacity=".22"/></pattern>
+    <linearGradient id="fadeg" x1="0" y1="0" x2="1" y2="0"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="fade"><rect width="480" height="116" fill="url(#fadeg)"/></mask>
+    <clipPath id="clip"><rect width="480" height="300" rx="18"/></clipPath>
   </defs>
   <style>
     .sans { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif }
     .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace }
+    @keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
+    @keyframes ring { 0% { opacity: .5; transform: scale(1) } 100% { opacity: 0; transform: scale(2.6) } }
+    @keyframes reveal { from { opacity: 0 } to { opacity: 1 } }
+    .cursor { animation: blink 1.1s steps(1) infinite }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 2.2s ease-out infinite }
+    .l { animation: reveal .01s linear backwards }
+    @media (prefers-reduced-motion: reduce) { .cursor, .ring, .l { animation: none } .ring { opacity: 0 } }
   </style>
-  <g clip-path="url(#clip)">
-    <rect width="520" height="236" fill="url(#bg)"/>
-    <ellipse cx="480" cy="0" rx="260" ry="150" fill="url(#glow)"/>
+  <g transform="translate(6 6)">
+    <g clip-path="url(#clip)">
+      <rect width="480" height="300" fill="url(#bg)"/>
+      <rect width="480" height="116" fill="url(#cover)"/>
+      <rect width="480" height="116" fill="url(#dots)" mask="url(#fade)"/>
+      <path d="M0 116.500h480" stroke="#e6eaef"/>
+      
+    <rect x="28" y="16" width="62" height="84" rx="7" fill="#ffffff" stroke="#d5dbe2"/>
+    <circle cx="43" cy="31" r="5.5" fill="#f1f4f7" stroke="#d5dbe2"/>
+    <rect x="53" y="26" width="27" height="3.5" rx="1.75" fill="#59636e"/><rect x="53" y="33" width="19" height="3" rx="1.5" fill="#cfd6de"/>
+    <rect x="38" y="48" width="42" height="3.5" rx="1.75" fill="#cfd6de"/><rect x="38" y="56" width="34" height="3.5" rx="1.75" fill="#0b8a58"/><rect x="38" y="64" width="40" height="3.5" rx="1.75" fill="#cfd6de"/><rect x="38" y="72" width="28" height="3.5" rx="1.75" fill="#0b8a58"/><rect x="38" y="80" width="38" height="3.5" rx="1.75" fill="#cfd6de"/><rect x="38" y="88" width="24" height="3.5" rx="1.75" fill="#cfd6de"/>
+    <path d="M100 58H138" stroke="#0b8a58" stroke-width="1.5" stroke-dasharray="3 4" stroke-linecap="round"/><path d="M134 54l5 4-5 4" fill="none" stroke="#0b8a58" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="150" y="18" width="188" height="32" rx="16" fill="#f1f4f7" stroke="#d5dbe2"/>
+    <text x="166" y="38.500" class="mono" font-size="11.5" fill="#3d4651">tailor this for the role</text>
+    <rect x="150" y="60" width="216" height="40" rx="11" fill="#ffffff" stroke="#d5dbe2"/>
+    <circle cx="172" cy="80" r="9" fill="#0b8a58" fill-opacity=".16" stroke="#0b8a58" stroke-width="1.2"/>
+    <path d="M167.500 80.300l3.200 3.200 5.800-6.200" fill="none" stroke="#0b8a58" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="190" y="72" width="86" height="4.5" rx="2.25" fill="#59636e"/><rect x="190" y="83" width="58" height="3.5" rx="1.75" fill="#cfd6de"/>
+    <rect x="296" y="70" width="58" height="20" rx="10" fill="none" stroke="#0b8a58" stroke-opacity=".6"/>
+    <text x="325" y="83.800" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing=".8" fill="#0b8a58">APPLIED</text>
+    </g>
+    <rect x=".5" y=".5" width="479" height="299" rx="17.5" fill="none" stroke="url(#rim)"/>
+    <rect x="398" y="14" width="66" height="24" rx="12" fill="#ffffff" fill-opacity=".85" stroke="#d5dbe2"/><circle class="ring" cx="412" cy="26" r="3.5" fill="#0b8a58"/><circle cx="412" cy="26" r="3.5" fill="#0b8a58"/><text x="424" y="30" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#3d4651">LIVE</text>
+
+    <text x="24" y="155" class="sans" font-size="23" font-weight="700" letter-spacing="-.4" fill="#12161c">Tailorly</text>
+    <text x="24" y="176" class="sans" font-size="13.500" fill="#59636e">AI career workspace</text>
+    <text x="438" y="154" text-anchor="end" class="mono" font-size="12.500" font-weight="700" fill="#0b8a58">tailorlycv.com</text>
+    <path d="M445 155l9.500-9.500m-7.500 0h7.500v7.500" fill="none" stroke="#0b8a58" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text class="sans" font-size="15" fill="#3d4651"><tspan x="24" y="206">Tailors resumes, scores them against job descriptions,</tspan><tspan x="24" y="229">matches roles, and auto-applies, all from one chat.</tspan></text>
+    <rect x="24" y="250" width="69" height="26" rx="13" fill="#f1f4f7" stroke="#d5dbe2"/><text x="58.5" y="267.300" text-anchor="middle" class="mono" font-size="11.500" fill="#3d4651">Next.js</text><rect x="101" y="250" width="76" height="26" rx="13" fill="#f1f4f7" stroke="#d5dbe2"/><text x="139.0" y="267.300" text-anchor="middle" class="mono" font-size="11.500" fill="#3d4651">Supabase</text><rect x="185" y="250" width="62" height="26" rx="13" fill="#f1f4f7" stroke="#d5dbe2"/><text x="216.0" y="267.300" text-anchor="middle" class="mono" font-size="11.500" fill="#3d4651">OpenAI</text><rect x="255" y="250" width="62" height="26" rx="13" fill="#f1f4f7" stroke="#d5dbe2"/><text x="286.0" y="267.300" text-anchor="middle" class="mono" font-size="11.500" fill="#3d4651">Stripe</text>
   </g>
-  <rect x="0.5" y="0.5" width="519" height="235" rx="15.5" fill="none" stroke="#d5dbe2"/>
-
-  <rect x="28" y="26" width="44" height="44" rx="12" fill="#f1f4f7" stroke="#d5dbe2"/>
-  <text x="50" y="55.5" text-anchor="middle" class="mono" font-size="20" font-weight="700" fill="#0b8a58">T</text>
-  <text x="88" y="46" class="sans" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#12161c">Tailorly</text>
-  <text x="88" y="66" class="sans" font-size="13.5" fill="#59636e">AI career workspace</text>
-
-  <rect x="428" y="30" width="64" height="24" rx="12" fill="#f1f4f7" stroke="#d5dbe2"/>
-  <circle cx="442" cy="42" r="3.5" fill="#0b8a58"/>
-  <text x="453" y="46" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#3d4651">LIVE</text>
-
-  <text class="sans" font-size="15" fill="#3d4651"><tspan x="28" y="112">Chat-first career platform. Tailors resumes, scores them</tspan><tspan x="28" y="135">against job descriptions, matches roles, and auto-applies.</tspan><tspan x="28" y="158">“Cursor for careers.”</tspan></text>
-
-  <path d="M28 186h464" stroke="#e6eaef"/>
-  <text x="28" y="212" class="mono" font-size="12" fill="#7b8591">Next.js · Supabase · OpenAI · Stripe</text>
-  <text x="474" y="212" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#0b8a58">tailorlycv.com</text>
-  <path d="M481 213l9-9m-7 0h7v7" fill="none" stroke="#0b8a58" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
